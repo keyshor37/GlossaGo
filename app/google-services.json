@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "918681761106",
+    "project_id": "glossago-bf74c",
+    "storage_bucket": "glossago-bf74c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918681761106:android:9da7c5717eb3cd394a768b",
+        "android_client_info": {
+          "package_name": "com.example.glossago"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtdEN8RQEEKyZ6RY-deqX-ZQDF3NerkmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
